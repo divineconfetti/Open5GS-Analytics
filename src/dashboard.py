@@ -228,7 +228,8 @@ def create_chart(title, x, y, color):
                 size=8,
                 line=dict(
                     color="white",
-                    width=1
+                    width
+                    =1
                 )
             ),
             hovertemplate="<b>%{x}</b><br>Value: %{y}<extra></extra>"

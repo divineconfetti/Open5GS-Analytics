@@ -16,3 +16,5 @@ logs/
 
 # Streamlit cache
 .streamlit/
+
+analytics.db
